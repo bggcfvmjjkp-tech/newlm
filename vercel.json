@@ -1,0 +1,18 @@
+{
+  "rewrites": [
+    {
+      "source": "/api/baocao-vandon-nv-data",
+      "destination": "/api/baocaoVandonNvData"
+    },
+    {
+      "source": "/((?!api/|assets/|.*\\..*).*)",
+      "destination": "/index.html"
+    }
+  ],
+  "crons": [
+    {
+      "path": "/api/cron/daily-drive-upload",
+      "schedule": "0 16 * * *"
+    }
+  ]
+}
